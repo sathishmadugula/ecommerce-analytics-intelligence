@@ -1,0 +1,14 @@
+CREATE DATABASE ecommerse_db;
+USE ecommerse_db;
+SHOW DATABASES;
+SHOW TABLES;
+SELECT COUNT(*) FROM ecommerce_sales;
+SELECT * FROM ecommerce_sales LIMIT 10;
+use ecommerse_db;
+show tables;
+select * from ecommerce_sales limit 10;
+select sum(Revenue) as total_revenue from ecommerce_sales;
+select count(distinct InvoiceNo) as Total_Orders,count(distinct CustomerID) as Total_Customers,sum(Quantity) as Total_Quantity_Sold,Round(sum(Revenue),2) as Total_Revenue from ecommerce_sales;
+select Year,Month,round(sum(Revenue),2) as Monthly_Revenue from ecommerce_sales group by Year,Month order by Year,Month;
+select Year, round(sum(Revenue),2) as Yearly_Revenue from ecommerce_sales group by Year order by Year;
+select Description,sum(Quantity) as Total_Quantity from ecommerce_sales group by Description order by Total_Quantity Desc limit 10;
