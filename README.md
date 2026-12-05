@@ -158,20 +158,6 @@ jupyter notebook
 - Develop additional business performance metrics.
 - Explore predictive analytics.
 
-## Dashboard Preview
-
-### Sales Performance Dashboard
-
-[![Sales Performance Dashboard](screenshots/sales-performance.png)](screenshots/sales-performance.png)
-
-### Customer Insights Dashboard
-
-[![Customer Insights Dashboard](screenshots/customer-insights.png)](screenshots/customer-insights.png)
-
-### Product Analytics Dashboard
-
-[![Product Analytics Dashboard](screenshots/product-analytics.png)](screenshots/product-analytics.png)
-
 
 ## Author
 
